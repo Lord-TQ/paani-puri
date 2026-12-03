@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4edda">
+<title>Sign in — Paani Puri Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Anton&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f4edda;--green:#123f31;--orange:#fa602d;--mint:#a9c88b;--gold:#e7a52e;--body:'DM Sans',sans-serif;--display:'Anton',Impact,sans-serif}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--cream);color:var(--green);font-family:var(--body);display:grid;grid-template-columns:1.05fr .95fr}a{color:inherit;text-decoration:none}.visual{background:var(--green);color:var(--cream);padding:34px 5vw;display:flex;flex-direction:column;justify-content:space-between;min-height:100vh;position:relative;overflow:hidden}.brand{font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;display:flex;gap:10px;align-items:center;z-index:2}.mark{width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:var(--orange);font:16px var(--display)}.visual-copy{position:relative;z-index:2}.visual h1{font:clamp(68px,10vw,145px)/.78 var(--display);margin:0 0 22px;color:var(--mint)}.visual p{font-size:13px;line-height:1.6;max-width:280px}.decor{position:absolute;width:min(44vw,500px);height:min(44vw,500px);border:1px solid #ffffff26;border-radius:50%;right:-10%;top:23%;box-shadow:0 0 0 30px #ffffff08,0 0 0 60px #ffffff08}.shell{position:absolute;width:200px;height:150px;left:50%;top:51%;transform:translate(-50%,-50%) rotate(-15deg);border-radius:52% 48% 48% 50%;background:radial-gradient(ellipse at 45% 35%,#ffe79b,#e8a333 65%,#a75915);box-shadow:inset -10px -10px 20px #9b4d12, inset 8px 8px 15px #fff0a1,0 24px 30px #071b14;z-index:1}.shell:before{content:'';position:absolute;width:55px;height:35px;top:18%;left:50%;transform:translateX(-50%);background:#291e12;border-radius:50%}.shell:after{content:'✳';position:absolute;right:-24px;top:0;color:var(--orange);font-size:46px}.visual-foot{font-size:9px;letter-spacing:.14em;text-transform:uppercase;z-index:2}.panel{display:grid;place-items:center;padding:40px 7vw}.form-wrap{width:min(100%,400px)}.back{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;display:inline-block;margin-bottom:55px}.back:hover{color:var(--orange)}.eyebrow{font-size:9px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:var(--orange)}h2{font:clamp(48px,6vw,74px)/.88 var(--display);margin:12px 0 12px}.intro{font-size:12px;color:#617269;margin:0 0 34px}.field{display:block;margin:0 0 19px}.field span{display:block;font-size:9px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}.field input{width:100%;border:1px solid #123f3133;border-radius:8px;background:#fff9e9;padding:15px 14px;color:var(--green);font:13px var(--body);outline:none}.field input:focus{border-color:var(--green);box-shadow:0 0 0 3px #123f3115}.submit{margin-top:8px;width:100%;border:0;border-radius:99px;background:var(--green);color:var(--cream);padding:16px;font:800 10px var(--body);letter-spacing:.13em;text-transform:uppercase;cursor:pointer;transition:.2s}.submit:hover{background:var(--orange);transform:translateY(-2px)}.message{min-height:20px;font-size:11px;line-height:1.5;margin:15px 0;color:var(--green)}.demo-note{border-top:1px solid #123f3122;padding-top:18px;color:#728078;font-size:10px;line-height:1.55}.demo-note strong{color:var(--green)}.signed{display:none;border-radius:12px;background:#e4ecd8;padding:18px;font-size:12px;line-height:1.5}.signed strong{display:block;font:28px var(--display);margin-bottom:4px}@media(max-width:720px){body{grid-template-columns:1fr}.visual{min-height:250px;padding:22px 7vw}.visual h1{font-size:62px}.visual-copy{margin:37px 0 10px}.visual p{max-width:220px;font-size:11px}.decor{width:230px;height:230px;right:-9%;top:8%}.shell{width:110px;height:85px;left:76%;top:54%}.shell:before{width:32px;height:20px}.shell:after{font-size:28px;right:-15px}.visual-foot{display:none}.panel{padding:38px 8vw 50px}.back{margin-bottom:38px}h2{font-size:58px}}
+</style>
+</head>
+<body>
+<aside class="visual"><a class="brand" href="index.html"><span class="mark">P</span> Paani Puri Co.</a><div class="decor"></div><div class="shell"></div><div class="visual-copy"><h1>GOOD<br>TO SEE<br>YOU.</h1><p>Your next six-bite moment is just around the corner.</p></div><div class="visual-foot">LITTLE SHELLS · BIG FEELINGS</div></aside>
+<main class="panel"><div class="form-wrap"><a class="back" href="index.html">← Back to the good stuff</a><div class="eyebrow">Your puri club account</div><h2>COME ON IN.</h2><p class="intro">Sign in for a little more crunch.</p><form id="login-form"><label class="field"><span>Email address</span><input id="email" type="email" autocomplete="email" placeholder="you@example.com" required></label><label class="field"><span>Password</span><input id="password" type="password" autocomplete="current-password" minlength="4" placeholder="At least 4 characters" required></label><button class="submit" type="submit">Sign in <span>↗</span></button></form><p class="message" id="message" role="status" aria-live="polite"></p><div class="signed" id="signed"><strong>YOU’RE IN.</strong><span id="welcome"></span></div><div class="demo-note"><strong>Demo sign-in:</strong> any valid email and password (4+ characters) will work. This demo does not create accounts or send credentials to a server.</div></div></main>
+<script>
+// Demo-only behavior. No passwords are stored or transmitted.
+document.querySelector('#login-form').addEventListener('submit', event => {
+  event.preventDefault();
+  const email = document.querySelector('#email').value.trim();
+  const password = document.querySelector('#password').value;
+  const message = document.querySelector('#message');
+  if (!email || password.length < 4) {
+    message.textContent = 'Enter a valid email and a password with at least 4 characters.';
+    return;
+  }
+  document.querySelector('#welcome').textContent = 'Welcome back, ' + email + '. Your demo session is ready.';
+  document.querySelector('#signed').style.display = 'block';
+  message.textContent = '';
+  event.currentTarget.hidden = true;
+});
+</script>
+</body>
+</html>
